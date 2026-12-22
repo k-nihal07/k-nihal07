@@ -1,15 +1,22 @@
-<img src="interactive_img.jpg" alt="Nihal Kata" width="100%">
+<h1 align="center">Nihal Kata</h1>
 
 <p align="center">
-<a href="https://www.nihalkata.me/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/nihal-kata-2214b531a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/k_nihal/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-<a href="mailto:katanihal455@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.nihalkata.me/"><img src="https://img.shields.io/badge/Portfolio-A7F3D0?style=for-the-badge&logo=googlechrome&logoColor=064E3B" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/nihal-kata-2214b531a/"><img src="https://img.shields.io/badge/LinkedIn-BFDBFE?style=for-the-badge&logo=linkedin&logoColor=1E3A8A" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/k_nihal/"><img src="https://img.shields.io/badge/LeetCode-FDE68A?style=for-the-badge&logo=leetcode&logoColor=78350F" alt="LeetCode"></a>
+  <a href="mailto:katanihal455@gmail.com"><img src="https://img.shields.io/badge/Email-FECACA?style=for-the-badge&logo=gmail&logoColor=7F1D1D" alt="Email"></a>
 </p>
 
-I'm a Data Science undergraduate (class of 2028, CGPA 8.96) who likes building backend and real-time systems end to end, from a concurrent order-matching engine to IoT parking and AI healthcare.
+## About Me
 
-**600+ LeetCode problems in Java** · **3rd of 100+ teams, Cybage Techfest 2026**
+**B.Tech Data Science (2028) · CGPA 8.96 · Hyderabad, India**
+<img align="right" src="interactive_img.jpg" alt="Nihal Kata" width="280" />
+I build backend and real-time systems end to end—from a concurrent order-matching engine in Java and Spring Boot to sensor-fusion IoT platforms and FastAPI/LLM healthcare backends.
+
+- **600+ LeetCode problems** solved in Java
+- **3rd place of 100+ teams** at Cybage Techfest 2026
+- Currently open to **SDE internships for 2027**
+<br clear="right" />
 
 ## Selected work
 
