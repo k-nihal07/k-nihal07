@@ -1,4 +1,4 @@
-<img src="header.jpeg" alt="Nihal Kata" width="100%">
+<img src="interactive_img.jpg" alt="Nihal Kata" width="100%">
 
 <p align="center">
 <a href="https://www.nihalkata.me/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge" alt="Portfolio"></a>
