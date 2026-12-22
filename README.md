@@ -1,16 +1,65 @@
-<div align="center">
-  <h1>Hi, I'm Nihal Kata ! 👋</h1>
-  <p><b>Data Science Student @ CMRCET | Web Dev Enthusiast | Problem Solver | SQL Enthisiast</b></p>
-</div>
+<img src="header.jpeg" alt="Nihal Kata" width="100%">
+
+<p align="center">
+<a href="https://www.nihalkata.me/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/nihal-kata-2214b531a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/k_nihal/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="mailto:katanihal455@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+I'm a Data Science undergraduate (class of 2028, CGPA 8.96) who likes building backend and real-time systems end to end, from a concurrent order-matching engine to IoT parking and AI healthcare.
+
+**600+ LeetCode problems in Java** · **3rd of 100+ teams, Cybage Techfest 2026**
+
+## Selected work
+
+### Order Matching Engine
+A price-time-priority engine for limit and market orders.
+- One worker thread per symbol, so symbols match in parallel and each order book has a single writer
+- Append-only PostgreSQL event log, replayed and verified on startup
+- Property-tested with jqwik over 1,000 generated order streams
+
+`Java` `Spring Boot` `PostgreSQL` `WebSocket/STOMP` `React` `Docker`
+
+### MANA-SEHAT · AI patient case-taking
+A multilingual assistant that interviews patients and gives doctors a structured summary.
+- OCR turns prescriptions and reports into one patient timeline (48 of 50 samples processed end to end)
+- Red-flag detection to prioritise critical cases, with consent-based ABHA/FHIR sync
+
+`FastAPI` `React` `LLM` `OCR`  ·  [Code](https://github.com/k-nihal07/MANA-SEHAT1) · [Live demo](https://mana-sehat.vercel.app/)
+
+### SPark · Smart car parking
+3rd place, Cybage Techfest 2026. A slot shows free only when the ultrasonic sensor and the camera both agree.
+- 15 ms average delay from object detection to frontend update
+
+`ESP32` `OpenCV` `Firebase`  ·  [Code](https://github.com/k-nihal07/S_park) · [Live demo](https://k-nihal07.github.io/S_park/)
+
+### Rakshatra · Travel safety companion
+One-tap SOS linked to a volunteer network, plus multi-modal route planning with fare estimates.
+
+`React` `Node.js` `Firebase`  ·  [Code](https://github.com/k-nihal07/RAKSHATRA) · [Live demo](https://rakshatra1.netlify.app/)
+
+### More
+- [**Scan Spectrum**](https://github.com/k-nihal07/Scanspectrum): 2D to 3D model converter
+- [**QR Code API**](https://github.com/k-nihal07/QR-Code-API): QR code generation service in FastAPI
+- [**MedTrack_DV**](https://github.com/springboardmentorpl/Hospital-Operations-and-Patient-Analytics-Dashboard-Group-2/tree/Nihal-Kata): hospital analytics pipeline and dashboards
+
+## Experience
+
+| Role | Organisation | Period |
+|---|---|---|
+| Data Visualization Intern (virtual) | Infosys Springboard | Jul 2026 – Sep 2026 |
+
+## Toolkit
+
+**Languages:** Java, Python, C, SQL, JavaScript  
+**Backend:** Spring Boot, FastAPI, Node.js, REST, WebSocket, Docker  
+**Data:** PostgreSQL, MySQL, MongoDB, Firebase, Pandas, Power BI, Tableau  
+**Fundamentals:** DSA, OOP, Operating Systems, DBMS, Concurrency
+
+## Certifications
+
+NPTEL (IIT Kanpur) Advanced R Programming, Elite · HackerRank Advanced SQL · IBM SQL and Relational Databases
 
 ---
-
-### 🔍 About Me
-- 🎓 **Currently:** Diving deep into Data Science at **CMRCET**.
-- 💻 **Passion:** Building responsive web applications and solving complex algorithmic challenges.
-- 🛠️ **Tools:** Python, SQL,Java,C, JavaScript, and React.
-- 🎯 **Goal:** Bridging the gap between raw data and actionable web insights.
-
-### 📫 Connect with Me
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:katanihal455@gmail.com)
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/nihal-kata-2214b531a/)
+Open to SDE internships for 2027 · [katanihal455@gmail.com](mailto:katanihal455@gmail.com)
