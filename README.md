@@ -49,7 +49,7 @@ One-tap SOS linked to a volunteer network, plus multi-modal route planning with 
 ### More
 - [**Scan Spectrum**](https://github.com/k-nihal07/Scanspectrum): 2D to 3D model converter
 - [**QR Code API**](https://github.com/k-nihal07/QR-Code-API): QR code generation service in FastAPI
-- [**MedTrack_DV**](https://github.com/springboardmentorpl/Hospital-Operations-and-Patient-Analytics-Dashboard-Group-2/tree/Nihal-Kata): hospital analytics pipeline and dashboards
+- [**MedTrack_DV**](https://github.com/k-nihal07/Hospital-Operations-and-Patient-Analytics-Dashboard): hospital analytics pipeline and dashboards
 
 ## Experience
 
